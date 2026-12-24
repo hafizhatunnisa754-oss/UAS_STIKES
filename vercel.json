@@ -35,6 +35,7 @@
         "CACHE_STORE": "array",
         "SESSION_DRIVER": "cookie",
         "LOG_CHANNEL": "stderr",
-        "MEDIA_STORAGE_DRIVER": "supabase"
+        "MEDIA_STORAGE_DRIVER": "supabase",
+        "SUPABASE_STORAGE_BUCKET": "portal_media"
     }
 }
