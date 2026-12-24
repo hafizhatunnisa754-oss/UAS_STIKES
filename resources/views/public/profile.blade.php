@@ -62,14 +62,21 @@
     </div>
 
     {{-- Sambutan Lengkap Ketua --}}
-    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#3B6E9C]">Sambutan Ketua STIKES</span>
-        <h2 class="text-xl sm:text-2xl font-bold text-[#022448] mt-1">{{ $institution->chairperson_name }}</h2>
-        <p class="text-sm text-slate-500">{{ $institution->chairperson_title }}</p>
-        <div class="mt-4 space-y-4 text-slate-600 leading-relaxed text-sm sm:text-base">
-            @foreach(preg_split('/\r\n\r\n|\n\n/', (string) $institution->chairperson_message) as $paragraph)
-                <p>{{ trim($paragraph) }}</p>
-            @endforeach
+    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        @if($institution->chairperson_photo_url)
+            <div class="lg:col-span-4">
+                <img src="{{ $institution->chairperson_photo_url }}" alt="{{ $institution->chairperson_name }}" class="w-full aspect-[4/5] object-cover object-top rounded-xl border border-slate-200">
+            </div>
+        @endif
+        <div class="{{ $institution->chairperson_photo_url ? 'lg:col-span-8' : 'lg:col-span-12' }}">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#3B6E9C]">Sambutan Ketua STIKES</span>
+            <h2 class="text-xl sm:text-2xl font-bold text-[#022448] mt-1">{{ $institution->chairperson_name }}</h2>
+            <p class="text-sm text-slate-500">{{ $institution->chairperson_title }}</p>
+            <div class="mt-4 space-y-4 text-slate-600 leading-relaxed text-sm sm:text-base">
+                @foreach(preg_split('/\r\n\r\n|\n\n/', (string) $institution->chairperson_message) as $paragraph)
+                    <p>{{ trim($paragraph) }}</p>
+                @endforeach
+            </div>
         </div>
     </div>
 </section>

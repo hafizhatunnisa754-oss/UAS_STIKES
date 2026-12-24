@@ -4,8 +4,9 @@
 
 @section('content')
 {{-- Hero Section --}}
-<section class="relative bg-gradient-to-br from-[#022448] via-[#1E3A5F] to-[#2D628F] text-white overflow-hidden">
-    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 1px 1px, #ffffff 1px, transparent 0); background-size: 28px 28px;"></div>
+<section class="relative bg-[#022448] text-white overflow-hidden">
+    <img src="{{ asset('images/portal/hero-campus.jpg') }}" alt="Kampus STIKES Cakrawala Medika" class="absolute inset-0 w-full h-full object-cover object-center opacity-35">
+    <div class="absolute inset-0 bg-gradient-to-r from-[#022448]/95 via-[#1E3A5F]/88 to-[#2D628F]/75"></div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
         <div class="max-w-3xl">
             <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm font-medium text-sky-100 mb-5">
@@ -99,18 +100,25 @@
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         @foreach($studyPrograms as $program)
-            <article class="bg-white rounded-xl border border-slate-200/90 p-6 flex flex-col justify-between hover:border-[#3B6E9C] hover:shadow-md transition">
+            <article class="bg-white rounded-xl border border-slate-200/90 overflow-hidden flex flex-col justify-between hover:border-[#3B6E9C] hover:shadow-md transition">
                 <div>
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                        <span class="px-2.5 py-1 rounded-md text-xs font-bold bg-[#1E3A5F] text-white">{{ $program->degree }}</span>
-                        <span class="px-2.5 py-1 rounded-md text-xs font-semibold {{ $program->accreditation === 'Unggul' ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-sky-50 text-[#2D628F] border border-sky-200' }}">
+                    <div class="h-40 bg-gradient-to-br from-[#022448] to-[#3B6E9C] relative overflow-hidden">
+                        @if($program->image_url)
+                            <img src="{{ $program->image_url }}" alt="{{ $program->name }}" class="w-full h-full object-cover">
+                        @else
+                            <div class="w-full h-full flex items-center justify-center text-white/90 text-2xl font-extrabold">{{ $program->degree }}</div>
+                        @endif
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md text-xs font-bold bg-[#022448]/90 text-white">{{ $program->degree }}</span>
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md text-xs font-semibold {{ $program->accreditation === 'Unggul' ? 'bg-emerald-600 text-white' : 'bg-white/95 text-[#022448]' }}">
                             Akreditasi {{ $program->accreditation }}
                         </span>
                     </div>
-                    <h3 class="text-lg font-bold text-[#022448]">{{ $program->name }}</h3>
-                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">{{ $program->summary }}</p>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-[#022448]">{{ $program->name }}</h3>
+                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">{{ $program->summary }}</p>
+                    </div>
                 </div>
-                <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                <div class="px-6 pb-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
                     <div>
                         <span class="font-semibold text-slate-700">Gelar: {{ $program->graduate_title }}</span>
                         <span class="mx-1.5">&bull;</span>
