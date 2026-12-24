@@ -1,0 +1,27 @@
+{
+  "mcp_server": "StitchMCP",
+  "tool": "list_projects",
+  "exported_at": "2026-12-24T14:21:05Z",
+  "projects": [
+    {
+      "name": "projects/16595505981783386116",
+      "title": "Portal STIKES Cakrawala Medika",
+      "visibility": "PRIVATE",
+      "createTime": "2026-12-24T14:10:37.862308Z",
+      "updateTime": "2026-12-24T14:20:54.271687Z",
+      "projectType": "PROJECT_DESIGN",
+      "origin": "MCP",
+      "deviceType": "DESKTOP",
+      "designSystemId": "assets/dd41f1cfd718471985b82fcacf9e0d4b"
+    },
+    {
+      "name": "projects/2481747417804654901",
+      "title": "UM Institutional Web Portal",
+      "visibility": "PRIVATE",
+      "createTime": "2026-12-16T14:46:16.964511Z",
+      "updateTime": "2026-12-16T16:41:53.938215Z",
+      "projectType": "DESIGN_V2",
+      "origin": "WEB"
+    }
+  ]
+}

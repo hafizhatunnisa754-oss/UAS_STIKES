@@ -1,0 +1,33 @@
+{
+  "name": "STIKES Cakrawala Medika — Slate Blue Design System",
+  "source": "Google Stitch (projects/16595505981783386116 / assets/dd41f1cfd718471985b82fcacf9e0d4b)",
+  "colors": {
+    "primary": "#022448",
+    "primary_container": "#1E3A5F",
+    "secondary": "#2D628F",
+    "accent_steel": "#3B6E9C",
+    "tertiary_medical": "#059669",
+    "tertiary_dark": "#00422C",
+    "background": "#F6FAFE",
+    "surface_low": "#F0F4F8",
+    "surface_container": "#EAEEF2",
+    "surface_high": "#E4E9ED",
+    "surface_card": "#FFFFFF",
+    "on_surface": "#171C1F",
+    "on_surface_variant": "#43474E",
+    "outline_variant": "#C4C6CF",
+    "warning_amber": "#B45309",
+    "error": "#BA1A1A"
+  },
+  "typography": {
+    "headlineFont": "Plus Jakarta Sans",
+    "bodyFont": "Inter",
+    "display_lg": "48px / 56px (700)",
+    "headline_lg": "36px / 44px (700)",
+    "headline_md": "24px / 32px (600)",
+    "headline_sm": "20px / 28px (600)",
+    "body_lg": "16px / 24px (400)",
+    "body_md": "14px / 22px (400)",
+    "body_sm": "12px / 18px (400)"
+  }
+}

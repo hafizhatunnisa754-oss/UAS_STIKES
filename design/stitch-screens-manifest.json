@@ -1,0 +1,80 @@
+{
+  "projectId": "16595505981783386116",
+  "projectTitle": "Portal STIKES Cakrawala Medika",
+  "designSystem": "assets/dd41f1cfd718471985b82fcacf9e0d4b",
+  "screens": [
+    {
+      "iteration": "Iterasi 1 (Awal)",
+      "screenId": "1b2c373c86f74adeb1db7dd4655eaf71",
+      "title": "Beranda - STIKES Cakrawala Medika",
+      "deviceType": "DESKTOP",
+      "resolution": "2560x9850",
+      "htmlFileId": "projects/16595505981783386116/files/e5882af02edb4d8ab8695de11f427c7c",
+      "screenshotFileId": "projects/16595505981783386116/files/2fa9bcf0554c425eae963b8fdb402cd0"
+    },
+    {
+      "iteration": "Iterasi 1 (Awal)",
+      "screenId": "8ee76115096b428a99e3eaf1a85ef525",
+      "title": "Direktori Lahan Praktik Klinik - STIKES Cakrawala Medika",
+      "deviceType": "DESKTOP",
+      "resolution": "2560x4090",
+      "htmlFileId": "projects/16595505981783386116/files/1dc05e207bda40baa4182724eb935af0",
+      "screenshotFileId": "projects/16595505981783386116/files/4cef5a1c6ffb4c2ba918fb7a189618bc"
+    },
+    {
+      "iteration": "Iterasi 1 (Awal)",
+      "screenId": "9c6d2730519044058ce8b9ed0f31762f",
+      "title": "Beranda Mobile - STIKES Cakrawala Medika",
+      "deviceType": "MOBILE",
+      "resolution": "780x8036",
+      "htmlFileId": "projects/16595505981783386116/files/eacb9fbb1e824a48a45dc25ff44f377a",
+      "screenshotFileId": "projects/16595505981783386116/files/deb07e6f2fdd4585a690aa8aba3408fb"
+    },
+    {
+      "iteration": "Iterasi 1 (Awal)",
+      "screenId": "6d5ef79423a64b26900374b9d9f07f50",
+      "title": "Panel Admin - Manajemen Lahan Praktik Klinik",
+      "deviceType": "DESKTOP",
+      "resolution": "2560x2260",
+      "htmlFileId": "projects/16595505981783386116/files/3eafb5e29bfb4f7ebad28addbc6c207c",
+      "screenshotFileId": "projects/16595505981783386116/files/c1a0b8a139c04a46a1794716d909c97f"
+    },
+    {
+      "iteration": "Revisi 1",
+      "screenId": "edcd17b7e8c64b08b97405b941bdf8a1",
+      "title": "Beranda - STIKES Cakrawala Medika (Revisi 1)",
+      "deviceType": "DESKTOP",
+      "resolution": "2560x10012",
+      "localExport": "design/beranda-desktop.html",
+      "htmlFileId": "projects/16595505981783386116/files/e36c6b8894724b98be5dbe8616821b1c",
+      "screenshotFileId": "projects/16595505981783386116/files/d3899a1cad4f45c2acd8a54ab7262a29"
+    },
+    {
+      "iteration": "Revisi 1",
+      "screenId": "4f3272681b9543d48820f890c6e656da",
+      "title": "Direktori Lahan Praktik Klinik - STIKES Cakrawala Medika (Revisi 1)",
+      "deviceType": "DESKTOP",
+      "resolution": "2560x4202",
+      "htmlFileId": "projects/16595505981783386116/files/d9e0b27553174e60bdf9b7c5fcda6669",
+      "screenshotFileId": "projects/16595505981783386116/files/09439d01c33a4107a98dcd02a9b94e95"
+    },
+    {
+      "iteration": "Revisi 2",
+      "screenId": "f3249a5f12724bd0b816c5f7c38ed3f3",
+      "title": "Beranda Mobile - STIKES Cakrawala Medika (Revisi 2)",
+      "deviceType": "MOBILE",
+      "resolution": "780x9524",
+      "htmlFileId": "projects/16595505981783386116/files/2b2e00a1b0764c93b02c1900cf45a100",
+      "screenshotFileId": "projects/16595505981783386116/files/cd4dcc33fc08495988997f476a9e2145"
+    },
+    {
+      "iteration": "Revisi 2",
+      "screenId": "0f3ee7cef0df4cbbaef8e55d23bb7ab0",
+      "title": "Panel Admin - Manajemen Lahan Praktik Klinik (Revisi 2)",
+      "deviceType": "DESKTOP",
+      "resolution": "2560x2260",
+      "htmlFileId": "projects/16595505981783386116/files/681fea9f9b0b48e494ab80088f877f5e",
+      "screenshotFileId": "projects/16595505981783386116/files/f6dfd5aba9814c268205abbb99a31203"
+    }
+  ]
+}
