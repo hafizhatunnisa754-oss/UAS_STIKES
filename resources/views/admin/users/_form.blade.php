@@ -1,11 +1,11 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
     <div>
         <label class="block text-sm font-medium text-slate-700 mb-1">Nama Lengkap *</label>
-        <input type="text" name="name" value="{{ old('name', $user->name ?? '') }}" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#3B6E9C]">
+        <input type="text" name="name" value="{{ old('name', $user->name ?? '') }}" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#0D9488]">
     </div>
     <div>
         <label class="block text-sm font-medium text-slate-700 mb-1">Alamat Email *</label>
-        <input type="email" name="email" value="{{ old('email', $user->email ?? '') }}" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#3B6E9C]">
+        <input type="email" name="email" value="{{ old('email', $user->email ?? '') }}" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#0D9488]">
     </div>
     <div>
         <label class="block text-sm font-medium text-slate-700 mb-1">Peran (Role) *</label>

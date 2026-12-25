@@ -31,7 +31,7 @@
         </div>
         <div class="md:col-span-2">
             <label class="block text-sm font-medium text-slate-700 mb-1">Foto Ketua STIKES (Opsional)</label>
-            <input type="file" name="chairperson_photo_file" accept="image/*" class="block w-full text-sm text-slate-600 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-[#F0F4F8] file:text-[#1E3A5F] file:font-semibold">
+            <input type="file" name="chairperson_photo_file" accept="image/*" class="block w-full text-sm text-slate-600 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-[#E6F4F1] file:text-[#0F4C5C] file:font-semibold">
             @if($setting->chairperson_photo_url)
                 <img src="{{ $setting->chairperson_photo_url }}" alt="Ketua" class="mt-3 h-28 rounded-lg border border-slate-200 object-cover">
             @endif
@@ -63,7 +63,7 @@
     </div>
 
     <div class="pt-4 border-t border-slate-200">
-        <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#1E3A5F] hover:bg-[#022448] text-white text-sm font-semibold cursor-pointer">Simpan Pengaturan</button>
+        <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#0F4C5C] hover:bg-[#0B3A47] text-white text-sm font-semibold cursor-pointer">Simpan Pengaturan</button>
     </div>
 </form>
 @endsection

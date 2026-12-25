@@ -7,16 +7,16 @@
 <div class="space-y-5">
     <div class="bg-white rounded-xl border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <form method="GET" action="{{ route('admin.announcements.index') }}" class="flex gap-2.5 flex-1">
-            <input type="text" name="q" value="{{ request('q') }}" placeholder="Cari judul pengumuman..." class="sm:w-64 rounded-lg border border-slate-300 px-3 py-2 text-sm outline-none focus:border-[#3B6E9C]">
+            <input type="text" name="q" value="{{ request('q') }}" placeholder="Cari judul pengumuman..." class="sm:w-64 rounded-lg border border-slate-300 px-3 py-2 text-sm outline-none focus:border-[#0D9488]">
             <button type="submit" class="px-4 py-2 rounded-lg bg-slate-800 text-white text-sm font-semibold cursor-pointer">Cari</button>
         </form>
-        <a href="{{ route('admin.announcements.create') }}" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#1E3A5F] hover:bg-[#022448] text-white text-sm font-semibold">+ Buat Pengumuman</a>
+        <a href="{{ route('admin.announcements.create') }}" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#0F4C5C] hover:bg-[#0B3A47] text-white text-sm font-semibold">+ Buat Pengumuman</a>
     </div>
 
     <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
         <div class="overflow-x-auto">
             <table class="min-w-full divide-y divide-slate-200 text-sm">
-                <thead class="bg-[#F0F4F8] text-slate-600 text-xs uppercase tracking-wider">
+                <thead class="bg-[#E6F4F1] text-slate-600 text-xs uppercase tracking-wider">
                     <tr>
                         <th class="px-4 py-3 text-left font-semibold">Judul</th>
                         <th class="px-4 py-3 text-left font-semibold">Kategori</th>
@@ -29,7 +29,7 @@
                     @forelse($announcements as $ann)
                         <tr class="hover:bg-slate-50">
                             <td class="px-4 py-3.5">
-                                <div class="font-semibold text-[#022448]">{{ $ann->title }}</div>
+                                <div class="font-semibold text-[#0B3A47]">{{ $ann->title }}</div>
                                 <div class="text-xs text-slate-500">Berlaku s.d. {{ $ann->valid_until ? $ann->valid_until->format('d/m/Y') : '-' }}</div>
                             </td>
                             <td class="px-4 py-3.5">{{ $ann->category }}</td>
@@ -46,7 +46,7 @@
                                 </span>
                             </td>
                             <td class="px-4 py-3.5 text-right whitespace-nowrap space-x-2">
-                                <a href="{{ route('admin.announcements.edit', $ann) }}" class="text-[#2D628F] font-semibold">Edit</a>
+                                <a href="{{ route('admin.announcements.edit', $ann) }}" class="text-[#0F766E] font-semibold">Edit</a>
                                 <form method="POST" action="{{ route('admin.announcements.destroy', $ann) }}" class="inline" onsubmit="return confirm('Hapus pengumuman ini?')">
                                     @csrf
                                     @method('DELETE')

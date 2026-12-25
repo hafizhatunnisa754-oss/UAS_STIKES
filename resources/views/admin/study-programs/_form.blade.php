@@ -1,7 +1,7 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
     <div class="md:col-span-2">
         <label class="block text-sm font-medium text-slate-700 mb-1">Nama Program Studi *</label>
-        <input type="text" name="name" value="{{ old('name', $studyProgram->name ?? '') }}" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#3B6E9C]">
+        <input type="text" name="name" value="{{ old('name', $studyProgram->name ?? '') }}" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-[#0D9488]">
     </div>
     <div>
         <label class="block text-sm font-medium text-slate-700 mb-1">Jenjang *</label>
@@ -37,11 +37,11 @@
     </div>
     <div class="md:col-span-2">
         <label class="block text-sm font-medium text-slate-700 mb-1">Gambar Prodi (Opsional, maks 2 MB)</label>
-        <input type="file" name="image" accept="image/*" class="block w-full text-sm text-slate-600 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-[#F0F4F8] file:text-[#1E3A5F] file:font-semibold">
+        <input type="file" name="image" accept="image/*" class="block w-full text-sm text-slate-600 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-[#E6F4F1] file:text-[#0F4C5C] file:font-semibold">
     </div>
     <div class="md:col-span-2">
         <label class="inline-flex items-center gap-2 text-sm text-slate-700 cursor-pointer">
-            <input type="checkbox" name="is_active" value="1" @checked(old('is_active', $studyProgram->is_active ?? true)) class="rounded border-slate-300 text-[#1E3A5F]">
+            <input type="checkbox" name="is_active" value="1" @checked(old('is_active', $studyProgram->is_active ?? true)) class="rounded border-slate-300 text-[#0F4C5C]">
             <span>Tampilkan program studi di portal publik</span>
         </label>
     </div>

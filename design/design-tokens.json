@@ -1,33 +1,22 @@
 {
-  "name": "STIKES Cakrawala Medika — Slate Blue Design System",
-  "source": "Google Stitch (projects/16595505981783386116 / assets/dd41f1cfd718471985b82fcacf9e0d4b)",
+  "name": "STIKES Cakrawala Medika — Medical Teal & Slate Modern Design System (Revisi Warna)",
+  "source": "Google Stitch (projects/16595505981783386116) — Revisi Palet Teal Medis & Slate Modern",
   "colors": {
-    "primary": "#022448",
-    "primary_container": "#1E3A5F",
-    "secondary": "#2D628F",
-    "accent_steel": "#3B6E9C",
-    "tertiary_medical": "#059669",
-    "tertiary_dark": "#00422C",
-    "background": "#F6FAFE",
-    "surface_low": "#F0F4F8",
-    "surface_container": "#EAEEF2",
-    "surface_high": "#E4E9ED",
+    "primary_dark": "#0B3A47",
+    "primary": "#0F4C5C",
+    "secondary_teal": "#0F766E",
+    "accent_medical_teal": "#0D9488",
+    "background": "#F4FAFA",
+    "surface_low": "#E6F4F1",
+    "surface_container": "#E0F2F1",
     "surface_card": "#FFFFFF",
-    "on_surface": "#171C1F",
-    "on_surface_variant": "#43474E",
-    "outline_variant": "#C4C6CF",
+    "on_surface": "#0F172A",
+    "on_surface_variant": "#475569",
     "warning_amber": "#B45309",
-    "error": "#BA1A1A"
+    "error": "#DC2626"
   },
   "typography": {
     "headlineFont": "Plus Jakarta Sans",
-    "bodyFont": "Inter",
-    "display_lg": "48px / 56px (700)",
-    "headline_lg": "36px / 44px (700)",
-    "headline_md": "24px / 32px (600)",
-    "headline_sm": "20px / 28px (600)",
-    "body_lg": "16px / 24px (400)",
-    "body_md": "14px / 22px (400)",
-    "body_sm": "12px / 18px (400)"
+    "bodyFont": "Inter"
   }
 }

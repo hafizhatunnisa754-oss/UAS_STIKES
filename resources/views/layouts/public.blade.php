@@ -10,17 +10,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="bg-[#F6FAFE] text-slate-900 antialiased flex flex-col min-h-screen overflow-x-hidden">
+<body class="bg-[#F4FAFA] text-slate-900 antialiased flex flex-col min-h-screen overflow-x-hidden">
     {{-- Top Institutional Info Bar --}}
-    <div class="bg-[#022448] text-slate-200 text-xs border-b border-white/10">
+    <div class="bg-[#0B3A47] text-slate-200 text-xs border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
             <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
                 <span class="inline-flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-sky-300 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    <svg class="w-3.5 h-3.5 text-teal-300 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                     <span>{{ $globalInstitution->phone }}</span>
                 </span>
                 <span class="hidden sm:inline-flex items-center gap-1.5">
-                    <svg class="w-3.5 h-3.5 text-sky-300 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <svg class="w-3.5 h-3.5 text-teal-300 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                     <span>{{ $globalInstitution->email }}</span>
                 </span>
             </div>
@@ -36,13 +36,13 @@
             <div class="flex items-center justify-between h-16 lg:h-20 gap-3">
                 {{-- Brand Logo --}}
                 <a href="{{ route('home') }}" class="flex items-center gap-3 min-w-0">
-                    <div class="w-10 h-10 rounded-lg bg-[#1E3A5F] text-white flex items-center justify-center shrink-0 shadow-xs">
+                    <div class="w-10 h-10 rounded-lg bg-[#0F4C5C] text-white flex items-center justify-center shrink-0 shadow-xs">
                         <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
                         </svg>
                     </div>
                     <div class="leading-tight min-w-0">
-                        <div class="font-bold text-[#022448] text-sm sm:text-base tracking-tight truncate">STIKES Cakrawala Medika</div>
+                        <div class="font-bold text-[#0B3A47] text-sm sm:text-base tracking-tight truncate">STIKES Cakrawala Medika</div>
                         <div class="text-[11px] text-slate-500 font-medium truncate">Sekolah Tinggi Ilmu Kesehatan</div>
                     </div>
                 </a>
@@ -62,7 +62,7 @@
                     @endphp
                     @foreach($navItems as $item)
                         <a href="{{ route($item['route']) }}"
-                           class="px-3 py-2 rounded-md text-sm font-medium transition-colors {{ $item['active'] ? 'bg-[#1E3A5F] text-white' : 'text-slate-700 hover:bg-slate-100 hover:text-[#1E3A5F]' }}">
+                           class="px-3 py-2 rounded-md text-sm font-medium transition-colors {{ $item['active'] ? 'bg-[#0F4C5C] text-white' : 'text-slate-700 hover:bg-slate-100 hover:text-[#0F4C5C]' }}">
                             {{ $item['label'] }}
                         </a>
                     @endforeach
@@ -71,11 +71,11 @@
                 {{-- Desktop Action --}}
                 <div class="hidden lg:flex items-center gap-2 shrink-0">
                     @auth
-                        <a href="{{ route('admin.dashboard') }}" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-semibold bg-[#3B6E9C] text-white hover:bg-[#2D628F] transition">
+                        <a href="{{ route('admin.dashboard') }}" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-semibold bg-[#0D9488] text-white hover:bg-[#0F766E] transition">
                             Panel Admin
                         </a>
                     @else
-                        <a href="{{ route('login') }}" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-semibold border border-[#1E3A5F] text-[#1E3A5F] hover:bg-[#1E3A5F] hover:text-white transition">
+                        <a href="{{ route('login') }}" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-semibold border border-[#0F4C5C] text-[#0F4C5C] hover:bg-[#0F4C5C] hover:text-white transition">
                             Masuk Admin
                         </a>
                     @endauth
@@ -86,7 +86,7 @@
                         @click="mobileOpen = !mobileOpen"
                         :aria-expanded="mobileOpen.toString()"
                         aria-label="Buka menu navigasi"
-                        class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-slate-200 text-[#1E3A5F] hover:bg-slate-100 transition shrink-0">
+                        class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-slate-200 text-[#0F4C5C] hover:bg-slate-100 transition shrink-0">
                     <svg x-show="!mobileOpen" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
                     </svg>
@@ -102,17 +102,17 @@
             <div class="px-4 py-3 space-y-1">
                 @foreach($navItems as $item)
                     <a href="{{ route($item['route']) }}"
-                       class="block px-3 py-3 rounded-lg text-sm font-medium {{ $item['active'] ? 'bg-[#1E3A5F] text-white' : 'text-slate-700 hover:bg-slate-100' }}">
+                       class="block px-3 py-3 rounded-lg text-sm font-medium {{ $item['active'] ? 'bg-[#0F4C5C] text-white' : 'text-slate-700 hover:bg-slate-100' }}">
                         {{ $item['label'] }}
                     </a>
                 @endforeach
                 <div class="pt-2 border-t border-slate-200">
                     @auth
-                        <a href="{{ route('admin.dashboard') }}" class="block w-full text-center px-4 py-3 rounded-lg text-sm font-semibold bg-[#3B6E9C] text-white">
+                        <a href="{{ route('admin.dashboard') }}" class="block w-full text-center px-4 py-3 rounded-lg text-sm font-semibold bg-[#0D9488] text-white">
                             Panel Admin
                         </a>
                     @else
-                        <a href="{{ route('login') }}" class="block w-full text-center px-4 py-3 rounded-lg text-sm font-semibold bg-[#1E3A5F] text-white">
+                        <a href="{{ route('login') }}" class="block w-full text-center px-4 py-3 rounded-lg text-sm font-semibold bg-[#0F4C5C] text-white">
                             Masuk Admin
                         </a>
                     @endauth
@@ -127,12 +127,12 @@
     </main>
 
     {{-- Institutional Footer --}}
-    <footer class="bg-[#022448] text-slate-200 mt-16 border-t border-slate-800">
+    <footer class="bg-[#0B3A47] text-slate-200 mt-16 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <div>
                     <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 rounded-lg bg-[#3B6E9C] text-white flex items-center justify-center shrink-0">
+                        <div class="w-10 h-10 rounded-lg bg-[#0D9488] text-white flex items-center justify-center shrink-0">
                             <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
                             </svg>

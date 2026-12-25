@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="min-h-screen bg-gradient-to-br from-[#022448] via-[#1E3A5F] to-[#2D628F] flex flex-col justify-center items-center p-4">
+<body class="min-h-screen bg-gradient-to-br from-[#0B3A47] via-[#0F4C5C] to-[#0F766E] flex flex-col justify-center items-center p-4">
     <div class="w-full max-w-md">
         @yield('content')
     </div>

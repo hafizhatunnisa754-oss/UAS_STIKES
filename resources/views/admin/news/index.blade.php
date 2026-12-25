@@ -7,7 +7,7 @@
 <div class="space-y-5">
     <div class="bg-white rounded-xl border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <form method="GET" action="{{ route('admin.news.index') }}" class="flex flex-wrap gap-2.5 flex-1">
-            <input type="text" name="q" value="{{ request('q') }}" placeholder="Cari judul berita..." class="sm:w-64 rounded-lg border border-slate-300 px-3 py-2 text-sm outline-none focus:border-[#3B6E9C]">
+            <input type="text" name="q" value="{{ request('q') }}" placeholder="Cari judul berita..." class="sm:w-64 rounded-lg border border-slate-300 px-3 py-2 text-sm outline-none focus:border-[#0D9488]">
             <select name="status" class="rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white outline-none">
                 <option value="">Semua Status</option>
                 <option value="published" @selected(request('status') === 'published')>Published</option>
@@ -15,13 +15,13 @@
             </select>
             <button type="submit" class="px-4 py-2 rounded-lg bg-slate-800 text-white text-sm font-semibold cursor-pointer">Filter</button>
         </form>
-        <a href="{{ route('admin.news.create') }}" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#1E3A5F] hover:bg-[#022448] text-white text-sm font-semibold">+ Tulis Berita</a>
+        <a href="{{ route('admin.news.create') }}" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#0F4C5C] hover:bg-[#0B3A47] text-white text-sm font-semibold">+ Tulis Berita</a>
     </div>
 
     <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
         <div class="overflow-x-auto">
             <table class="min-w-full divide-y divide-slate-200 text-sm">
-                <thead class="bg-[#F0F4F8] text-slate-600 text-xs uppercase tracking-wider">
+                <thead class="bg-[#E6F4F1] text-slate-600 text-xs uppercase tracking-wider">
                     <tr>
                         <th class="px-4 py-3 text-left font-semibold">Judul</th>
                         <th class="px-4 py-3 text-left font-semibold">Kategori</th>
@@ -34,7 +34,7 @@
                     @forelse($newsItems as $item)
                         <tr class="hover:bg-slate-50">
                             <td class="px-4 py-3.5">
-                                <div class="font-semibold text-[#022448]">{{ $item->title }}</div>
+                                <div class="font-semibold text-[#0B3A47]">{{ $item->title }}</div>
                                 <div class="text-xs text-slate-500">/{{ $item->slug }}</div>
                             </td>
                             <td class="px-4 py-3.5 text-slate-700">{{ $item->category }}</td>
@@ -45,7 +45,7 @@
                                 </span>
                             </td>
                             <td class="px-4 py-3.5 text-right whitespace-nowrap space-x-2">
-                                <a href="{{ route('admin.news.edit', $item) }}" class="text-[#2D628F] font-semibold">Edit</a>
+                                <a href="{{ route('admin.news.edit', $item) }}" class="text-[#0F766E] font-semibold">Edit</a>
                                 <form method="POST" action="{{ route('admin.news.destroy', $item) }}" class="inline" onsubmit="return confirm('Hapus berita ini?')">
                                     @csrf
                                     @method('DELETE')

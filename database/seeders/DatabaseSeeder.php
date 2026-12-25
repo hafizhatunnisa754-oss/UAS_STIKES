@@ -64,7 +64,7 @@ class DatabaseSeeder extends Seeder
                 'duration_semesters' => 8,
                 'summary' => 'Membentuk sarjana keperawatan yang cakap dalam asuhan keperawatan berbasis bukti ilmiah, kepemimpinan klinis, dan komunikasi terapeutik.',
                 'description' => "Program Studi S1 Ilmu Keperawatan STIKES Cakrawala Medika dirancang untuk menghasilkan sarjana keperawatan yang unggul dalam pengkajian, perencanaan, implementasi, dan evaluasi asuhan keperawatan holistik.\n\nMahasiswa dibekali praktikum laboratorium keperawatan dasar, medikal bedah, gawat darurat, maternitas, anak, dan komunitas sebelum diterjunkan ke rumah sakit pendidikan dan puskesmas mitra.",
-                'image_path' => "{$imgBase}/lab-keperawatan.jpg",
+                'image_path' => "{$imgBase}/prodi-keperawatan.jpg",
                 'is_active' => true,
             ],
             [
@@ -76,7 +76,7 @@ class DatabaseSeeder extends Seeder
                 'duration_semesters' => 2,
                 'summary' => 'Program rotasi klinik intensif selama dua semester di rumah sakit rujukan dan fasilitas kesehatan primer untuk mencetak perawat profesional tersertifikasi.',
                 'description' => "Program Pendidikan Profesi Ners merupakan tahapan lanjutan bagi lulusan S1 Keperawatan yang berfokus pada praktik klinik langsung di bawah bimbingan Preceptor dan Clinical Instructor (CI) berpengalaman.\n\nStase praktik meliputi Keperawatan Medikal Bedah, Gawat Darurat & Kritis (IGD/ICU), Maternitas, Anak, Jiwa, Gerontik, Manajemen Keperawatan, dan Komunitas.",
-                'image_path' => "{$imgBase}/rs-rujukan.jpg",
+                'image_path' => "{$imgBase}/prodi-ners.jpg",
                 'is_active' => true,
             ],
             [
@@ -88,7 +88,7 @@ class DatabaseSeeder extends Seeder
                 'duration_semesters' => 6,
                 'summary' => 'Menyiapkan ahli madya kebidanan yang terampil mendampingi kesehatan ibu, bayi baru lahir, balita, dan pelayanan kebidanan komunitas.',
                 'description' => "Program Studi D3 Kebidanan menekankan keterampilan vokasional kebidanan yang aman, empatik, dan sesuai standar pelayanan kesehatan ibu dan anak.\n\nMahasiswa menjalani praktik lapangan secara bertahap di RS Ibu dan Anak, ruang bersalin rumah sakit umum, puskesmas mampu PONED, serta praktik mandiri bidan jejaring.",
-                'image_path' => "{$imgBase}/lab-kebidanan.jpg",
+                'image_path' => "{$imgBase}/prodi-kebidanan.jpg",
                 'is_active' => true,
             ],
             [
@@ -100,7 +100,7 @@ class DatabaseSeeder extends Seeder
                 'duration_semesters' => 8,
                 'summary' => 'Menghasilkan sarjana farmasi yang menguasai pelayanan kefarmasian klinik, formulasi sediaan farmasi, dan edukasi penggunaan obat rasional.',
                 'description' => "Program Studi S1 Farmasi Klinik dan Komunitas memadukan ilmu farmasetika, farmakologi, kimia medisinal, dan pelayanan kefarmasian berorientasi pasien.\n\nPraktik kerja lapangan dilaksanakan di Instalasi Farmasi Rumah Sakit (IFRS), apotek jejaring modern, serta gudang farmasi dinas kesehatan.",
-                'image_path' => "{$imgBase}/apotek-farmasi.jpg",
+                'image_path' => "{$imgBase}/prodi-farmasi.jpg",
                 'is_active' => true,
             ],
             [
@@ -112,7 +112,7 @@ class DatabaseSeeder extends Seeder
                 'duration_semesters' => 6,
                 'summary' => 'Mencetak analis kesehatan kompeten dalam pemeriksaan hematologi, kimia klinik, mikrobiologi, imunologi, dan penjaminan mutu laboratorium.',
                 'description' => "Program Studi D3 Teknologi Laboratorium Medis (TLM) mempersiapkan tenaga ahli madya yang teliti dalam pemeriksaan spesimen klinis menggunakan instrumen diagnostik modern.\n\nMahasiswa menjalani praktik klinik di Laboratorium Kesehatan Daerah (Labkesda), laboratorium patologi klinik rumah sakit, serta laboratorium diagnostik swasta terakreditasi.",
-                'image_path' => "{$imgBase}/lab-diagnostik.jpg",
+                'image_path' => "{$imgBase}/prodi-tlm.jpg",
                 'is_active' => true,
             ],
         ];
@@ -174,7 +174,7 @@ class DatabaseSeeder extends Seeder
                 'clinical_units' => 'ICU, ICCU, IGD Terpadu, Bedah Sentral, Hemodialisis',
                 'contact_person' => 'Ns. Dewi Kartika, M.Kep., Sp.KMB',
                 'description' => 'Lahan praktik klinik unggulan untuk mahasiswa Profesi Ners khususnya stase keperawatan gawat darurat, keperawatan kritis, dan manajemen keperawatan.',
-                'image_path' => "{$imgBase}/lab-keperawatan.jpg",
+                'image_path' => "{$imgBase}/site-ansari-saleh.jpg",
                 'is_active' => true,
             ],
             [
@@ -191,7 +191,7 @@ class DatabaseSeeder extends Seeder
                 'clinical_units' => 'Rawat Inap Dewasa, IGD, Maternitas, Perinatologi',
                 'contact_person' => 'Ns. Siti Aminah, S.Kep.',
                 'description' => 'Mitra rumah sakit swasta islami yang menyediakan bimbingan klinik intensif dengan pendekatan asuhan keperawatan spiritual dan humanis bagi peserta Profesi Ners.',
-                'image_path' => "{$imgBase}/rs-rujukan.jpg",
+                'image_path' => "{$imgBase}/site-rs-islam.jpg",
                 'is_active' => true,
             ],
             [
@@ -208,7 +208,7 @@ class DatabaseSeeder extends Seeder
                 'clinical_units' => 'Ruang Bersalin (VK), Nifas, Perinatologi, Poli KIA & KB',
                 'contact_person' => 'Bdn. Hj. Noor Laila, S.ST., M.Keb.',
                 'description' => 'Rumah Sakit Ibu dan Anak mitra utama Program Studi D3 Kebidanan untuk pencapaian target kompetensi asuhan persalinan normal, nifas, dan neonatal.',
-                'image_path' => "{$imgBase}/lab-kebidanan.jpg",
+                'image_path' => "{$imgBase}/site-rsia-annisa.jpg",
                 'is_active' => true,
             ],
             [
@@ -225,7 +225,7 @@ class DatabaseSeeder extends Seeder
                 'clinical_units' => 'Antenatal Care (ANC), Imunisasi Bayi, Konseling Laktasi, KB',
                 'contact_person' => 'Bdn. Maya Sari, S.Tr.Keb.',
                 'description' => 'Klinik kesehatan ibu dan anak modern di Banjarbaru yang mendukung praktik pelayanan kebidanan berkesinambungan (continuity of care).',
-                'image_path' => "{$imgBase}/puskesmas-klinik.jpg",
+                'image_path' => "{$imgBase}/site-klinik-bunda.jpg",
                 'is_active' => true,
             ],
             [
@@ -242,7 +242,7 @@ class DatabaseSeeder extends Seeder
                 'clinical_units' => 'Depo Rawat Jalan, Depo Rawat Inap, PIO, Farmasi Klinis, Gudang Obat',
                 'contact_person' => 'apt. Rudi Hartono, M.Farm.Klin.',
                 'description' => 'Lahan praktik pelayanan farmasi rumah sakit meliputi pengelolaan perbekalan farmasi, pemantauan terapi obat (PTO), dan Pelayanan Informasi Obat (PIO).',
-                'image_path' => "{$imgBase}/apotek-farmasi.jpg",
+                'image_path' => "{$imgBase}/site-ifrs-zalecha.jpg",
                 'is_active' => true,
             ],
             [
@@ -293,7 +293,7 @@ class DatabaseSeeder extends Seeder
                 'clinical_units' => 'Flebotomi, Imunoserologi, Urinalisis, Kontrol Mutu Internal',
                 'contact_person' => 'M. Rizky Pratama, S.Tr.AK',
                 'description' => 'Laboratorium diagnostik swasta modern yang melatih ketepatan pra-analitik, flebotomi pasien rawat jalan, serta validasi hasil uji laboratorium.',
-                'image_path' => "{$imgBase}/lab-diagnostik.jpg",
+                'image_path' => "{$imgBase}/site-lab-diagnostika.jpg",
                 'is_active' => true,
             ],
         ];
@@ -327,7 +327,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Utama Lt. 3',
                 'capacity' => 48,
                 'description' => 'Pusat Uji Kompetensi Klinis Terstruktur (Objective Structured Clinical Examination) dengan 12 stasiun ujian, sistem CCTV pengawasan, dan ruang briefing penguji standar nasional.',
-                'image_path' => "{$imgBase}/berita-seminar.jpg",
+                'image_path' => "{$imgBase}/fac-osce-center.jpg",
                 'is_active' => true,
             ],
             [
@@ -347,7 +347,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Ibnu Sina Lt. 2',
                 'capacity' => 32,
                 'description' => 'Menunjang praktikum peracikan sediaan steril dan non-steril, analisis instrumen spektrofotometri, serta simulasi apotek pendidikan (Mini Apotek).',
-                'image_path' => "{$imgBase}/apotek-farmasi.jpg",
+                'image_path' => "{$imgBase}/fac-lab-farmasetika.jpg",
                 'is_active' => true,
             ],
             [
@@ -357,7 +357,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Ibnu Sina Lt. 1',
                 'capacity' => 30,
                 'description' => 'Dilengkapi biosafety cabinet, mikroskop binokuler digital, hematology analyzer, sentrifus klinis, dan inkubator kultur mikroba untuk pelatihan mahasiswa D3 TLM.',
-                'image_path' => "{$imgBase}/lab-diagnostik.jpg",
+                'image_path' => "{$imgBase}/fac-lab-patologi.jpg",
                 'is_active' => true,
             ],
             [
@@ -396,7 +396,7 @@ class DatabaseSeeder extends Seeder
                 'category' => 'Prestasi',
                 'excerpt' => 'Hasil Uji Kompetensi Mahasiswa Bidang Kesehatan periode terbaru menunjukkan capaian first taker di atas rata-rata nasional.',
                 'content' => "BANJARMASIN — Prestasi membanggakan kembali diraih oleh lulusan Pendidikan Profesi Ners dan D3 Kebidanan STIKES Cakrawala Medika pada Uji Kompetensi Nasional periode terakhir dengan persentase kelulusan first taker mencapai 96,4%.\n\nCapaian ini tidak lepas dari program pendampingan intensif try-out berbasis CBT dan simulasi OSCE Center Terpadu yang rutin dilaksanakan sebelum periode ujian nasional.",
-                'image_path' => "{$imgBase}/hero-campus.jpg",
+                'image_path' => "{$imgBase}/berita-ukom-prestasi.jpg",
                 'status' => 'published',
                 'published_at' => now()->subDays(5),
             ],
@@ -426,7 +426,7 @@ class DatabaseSeeder extends Seeder
                 'category' => 'Kemahasiswaan',
                 'excerpt' => 'Penelitian mengenai optimalisasi deteksi dini anemia remaja putri berbasis skrining lapangan berhasil memukau dewan juri.',
                 'content' => "BANJARMASIN — Delegasi mahasiswa D3 Teknologi Laboratorium Medis STIKES Cakrawala Medika meraih Juara II pada ajang Lomba Karya Tulis Ilmiah Kesehatan tingkat nasional.\n\nKarya ilmiah tersebut menggabungkan metode pemeriksaan kadar hemoglobin cepat dengan modul edukasi gizi terintegrasi bagi siswi sekolah menengah.",
-                'image_path' => "{$imgBase}/lab-diagnostik.jpg",
+                'image_path' => "{$imgBase}/berita-juara-kti.jpg",
                 'status' => 'published',
                 'published_at' => now()->subDays(20),
             ],
@@ -436,7 +436,7 @@ class DatabaseSeeder extends Seeder
                 'category' => 'Klinik',
                 'excerpt' => 'Sebanyak 45 pembimbing klinik dari rumah sakit dan puskesmas mitra mengikuti penyegaran metode evaluasi bedside teaching.',
                 'content' => "BANJARMASIN — Unit Penjaminan Mutu dan Koordinator Praktik Klinik menyelenggarakan Workshop Preceptorship guna menyamakan standar penilaian capaian kompetensi mahasiswa di seluruh lahan praktik mitra.\n\nMelalui kegiatan ini, kualitas bimbingan klinik diharapkan semakin terukur dan selaras dengan kebutuhan pelayanan kesehatan terkini.",
-                'image_path' => "{$imgBase}/lab-keperawatan.jpg",
+                'image_path' => "{$imgBase}/berita-workshop-ci.jpg",
                 'status' => 'published',
                 'published_at' => now()->subDays(26),
             ],
